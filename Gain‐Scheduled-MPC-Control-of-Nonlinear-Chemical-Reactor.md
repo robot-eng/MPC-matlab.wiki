@@ -20,6 +20,6 @@
 
 3. MPC Multiple sim(mmpc_mdl), T=60
 
-<p align="center"><img width="50%" src="/image/MMPC.png"></p>
+<p align="center"><img width="50%" src="https://github.com/robot-eng/MPC-matlab/blob/eb6709df4919eb3f8d0ecc38d7273ec8e4b2b2d1/image/MMPC.png"></p>
 <p>References: </p>
 [1] Seborg, D. E., T. F. Edgar, and D. A. Mellichamp, Process Dynamics and Control, 2nd Edition, Wiley, 2004.
