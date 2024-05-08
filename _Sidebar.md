@@ -1,6 +1,5 @@
 # My menu
 * [Home][home]
-   * [sc][cs]
 * [Model predictive control][MPC]
    * [Gain-Scheduled MPC Control of Nonlinear Chemical Reactor][Gain-ScheduledNCR]
 * [Matlab][Matlab]
