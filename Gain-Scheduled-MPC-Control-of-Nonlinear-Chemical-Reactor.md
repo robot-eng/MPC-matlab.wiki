@@ -5,9 +5,9 @@
 <p align="center"><img width="50%" src="https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/image.png"></p>
 <p>This system is a jacketed non-adiabatic tank reactor described extensively in [1]. The vessel is assumed to be perfectly mixed, and a single first-order exothermic and irreversible reaction, A --> B, takes place. The inlet stream of reagent A is fed to the tank at a constant volumetric rate. The product stream exits continuously at the same volumetric rate, and liquid density is constant. Thus, the volume of reacting liquid is constant.</p>
 
-| The inputs of the CSTR model are:         | The outputs of the model, which are also the model states, are:    |    
-| ----------------------------------------  | ------------------------------------------------------------------ |
-| ![alt text](https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/image-1.png           | ![alt text](https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/image-2.png)                                                                   |
+The inputs of the CSTR model are: ![alt text](https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/image-1.png) 
+        
+The outputs of the model, which are also the model states, are: ![alt text](https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/image-2.png)  
 
 - [Gain-Scheduled MPC Control of Nonlinear Chemical Reactor](</Gain-Scheduled MPC Control of Nonlinear Chemical Reactor/Gain-Scheduled MPC Control of Nonlinear Chemical Reactor.pdf>)
 1. MPC single sim(mpc_mdl,10) / T=10
