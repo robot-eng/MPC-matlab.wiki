@@ -1,5 +1,6 @@
 # My menu
 * [Home][home]
+   * [sc][cs]
 * [Model predictive control][MPC]
 * [Matlab][Matlab]
 
