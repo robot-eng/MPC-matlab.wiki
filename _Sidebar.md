@@ -2,7 +2,7 @@
 * [Home][home]
    * [sc][cs]
 * [Model predictive control][MPC]
-      * [Gain-Scheduled MPC Control of Nonlinear Chemical Reactor][Gain-ScheduledNCR]
+   * [Gain-Scheduled MPC Control of Nonlinear Chemical Reactor][Gain-ScheduledNCR]
 * [Matlab][Matlab]
    * [Format Text in the Live Editor (file.mlx)][FormatTextintheLiveEditor]
    * [Funtion model][Funtionmodel]
