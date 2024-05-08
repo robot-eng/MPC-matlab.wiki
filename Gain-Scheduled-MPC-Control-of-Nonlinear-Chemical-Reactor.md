@@ -15,6 +15,7 @@ The outputs of the model, which are also the model states, are: ![alt text](http
 ![alt text](https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/10.png)
 
 2. MPC single sim(mpc_mdl,60) / T= 60
+
 ![alt text](https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/60.png)
 
 3. MPC Multiple sim(mmpc_mdl), T=60
