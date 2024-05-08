@@ -12,14 +12,14 @@ The outputs of the model, which are also the model states, are: ![alt text](http
 - [Gain-Scheduled MPC Control of Nonlinear Chemical Reactor](</Gain-Scheduled MPC Control of Nonlinear Chemical Reactor/Gain-Scheduled MPC Control of Nonlinear Chemical Reactor.pdf>)
 1. MPC single sim(mpc_mdl,10) / T=10
    
-<p align="center"><img width="50%" src="https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/10.png"></p>
+![alt text](https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/10.png)
 
 2. MPC single sim(mpc_mdl,60) / T= 60
-<p align="center"><img width="50%" src="https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/60.png"></p>
+![alt text](https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/60.png)
 
 3. MPC Multiple sim(mmpc_mdl), T=60
 
-<p align="center"><img width="50%" src="https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/MMPC.png"></p>
+![alt text](https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/MMPC.png)
 
 <p>References: </p>
 [1] Seborg, D. E., T. F. Edgar, and D. A. Mellichamp, Process Dynamics and Control, 2nd Edition, Wiley, 2004.
