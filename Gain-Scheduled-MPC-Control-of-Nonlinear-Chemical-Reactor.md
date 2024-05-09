@@ -7,11 +7,17 @@
 
 The inputs of the CSTR model are: 
 
-![alt text](https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/image-1.png) 
+$u_1=CA_i$ Concentration of $A$ in inlet feed stream $[kgmol/m^3]$
+
+$u_2=T_i$ Inlet feed stream temperature $[K]$
+
+$u_3=T_c$ Jacket coolant temperature $[K]$
         
 The outputs of the model, which are also the model states, are: 
 
-![alt text](https://github.com/robot-eng/MPC-matlab/blob/090f87319f1bdbf07e82b94e2664cd936d81adbe/image/image-2.png)  
+$y_1=x_1=CA$ Concentration of $A$ in reactor tank $[kgmol/m^3]$
+
+$y_2=x_2=T$ Reactor temperature $[K]$  
 
 - [Gain-Scheduled MPC Control of Nonlinear Chemical Reactor](</Gain-Scheduled MPC Control of Nonlinear Chemical Reactor/Gain-Scheduled MPC Control of Nonlinear Chemical Reactor.pdf>)
 1. MPC single sim(mpc_mdl,10) / T=10
