@@ -1,6 +1,6 @@
 # Statistical Functions
 
-Measures of Central Tendency
+## Measures of Central Tendency
 |Function|	Description|
 |---------|----------------|
 |[mean](https://www.mathworks.com/help/matlab/ref/mean.html)	|Arithmetic mean|
@@ -10,7 +10,7 @@ Measures of Central Tendency
 |[geomean](https://www.mathworks.com/help/stats/geomean.html)	|Geometric mean|
 |[harmean](https://www.mathworks.com/help/stats/harmmean.html)	|Harmonic mean  |     
 
-Measures of Spread
+## Measures of Spread
 |Function | Description|
 |-- | --|
 |[range](https://www.mathworks.com/help/stats/range.html)	|Range of values (largest minus smallest)|
@@ -19,7 +19,7 @@ Measures of Spread
 |[mad](https://www.mathworks.com/help/stats/mad.html)|	Mean absolute deviation|
 |[iqr](https://www.mathworks.com/help/stats/prob.normaldistribution.iqr.html)	|Interquartile range (75th percentile minus 25th percentile)|
 
-Measures of Shape
+## Measures of Shape
 |Function|	Description|
 |--------|-----------------|
 |[skewness](https://www.mathworks.com/help/stats/skewness.html)	|Skewness (third central moment)|
