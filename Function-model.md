@@ -1,4 +1,4 @@
-## Funtion model
+## Function model
 ### ${\textsf{\color{orange}Basic Models}}$
 - [tf](https://www.mathworks.com/help/control/ref/tf.html) - Transfer function model
 - [zpk](https://www.mathworks.com/help/control/ref/zpk.html) - Zero-pole-gain model
