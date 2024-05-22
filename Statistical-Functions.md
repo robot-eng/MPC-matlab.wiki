@@ -1,4 +1,4 @@
-Statistical Functions
+#Statistical Functions
 
 Measures of Central Tendency
 |Function|	Description|
